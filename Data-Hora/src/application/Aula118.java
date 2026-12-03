@@ -3,6 +3,7 @@ package application;
 import java.time.Instant;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
+import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
 
 
@@ -22,6 +23,32 @@ public class Aula118 {
 		System.out.println(d02);
 		System.out.println(d03);
 		System.out.println(d04.format(fmt1));
+		
+		System.out.println("Day of Month: " + d04.getDayOfMonth());
+		System.out.println("Month of Year: " + d01.getMonth());
+		
+		// data conforme o sistema
+		LocalDate r1 = LocalDate.ofInstant(d03, ZoneId.systemDefault());
+		LocalDate r2 = LocalDate.ofInstant(d03, ZoneId.of("Portugal"));
+		
+		LocalDateTime r3 = LocalDateTime.ofInstant(d03, ZoneId.systemDefault());
+		
+		System.out.println(r1);
+		System.out.println(" ");
+		System.out.println(r2);
+		
+		System.out.println(" ");
+		System.out.println(r3);
+		
+		//Datas com dias a mais ou menos
+		
+		LocalDate pastWeekLocalDate = d04.minusDays(7);
+		System.out.println(" ");
+		System.out.println(pastWeekLocalDate);
+		
+		
+		
+		
 
 	}
 
