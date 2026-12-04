@@ -43,8 +43,12 @@ public class Aula118 {
 		//Datas com dias a mais ou menos
 		
 		LocalDate pastWeekLocalDate = d04.minusDays(7);
-		System.out.println(" ");
+		LocalDateTime nextWeekLocalDateTime = d02.plusDays(7);
+		System.out.println(" past");
 		System.out.println(pastWeekLocalDate);
+		System.out.println(" next");
+		System.out.println(nextWeekLocalDateTime);
+
 		
 		
 		
