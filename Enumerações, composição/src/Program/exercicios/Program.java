@@ -5,6 +5,9 @@ import java.util.Scanner;
 
 import entities.enums.OrderStatus;
 import entities.exercicios.Client;
+import entities.exercicios.Order;
+import entities.exercicios.OrderItem;
+import entities.exercicios.Product;
 
 
 public class Program {
@@ -43,12 +46,15 @@ public class Program {
 		System.out.println("Quantity: ");
 		Integer quantity = sc.nextInt();
 		
+		Product product = new Product(nameP, priceP);
 		
-		
+		OrderItem it = new OrderItem(quantity, priceP, product);
 	}
+	System.out.println(" ");
+	System.out.println("ORDER SUMMARY RESUME");
 	
-		
-		
+	
+			
 	} 
 
 }

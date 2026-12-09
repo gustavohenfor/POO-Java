@@ -5,7 +5,7 @@ public class OrderItem {
 	private Integer quantity;
 	private Double price;
 	
-	private Product product;
+	public Product product;
 	
 	OrderItem(){
 		
@@ -16,10 +16,11 @@ public class OrderItem {
 	}
 	
 
-	public OrderItem(Integer quantity, Double price) {
-		
-		this.quantity = quantity;
-		this.price = price;
+	public OrderItem(Integer quantity, Double price, Product product) {
+	    this.quantity = quantity;
+	    this.price = price;
+	    this.product = product;
+	}
 		
 	}
 
@@ -38,6 +39,7 @@ public class OrderItem {
 	public void setPrice(Double price) {
 		this.price = price;
 	}
+	
 	
 	
 

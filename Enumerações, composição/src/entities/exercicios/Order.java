@@ -57,6 +57,15 @@ public class Order {
 	public void setStatus(OrderStatus status) {
 		this.status = status;
 	}
+
+	@Override
+	public String toString() {
+		return "Order [moment=" + moment + ", status=" + status + ", client=" + client + ", items=" + items
+				+ ", total()=" + total() + ", getMoment()=" + getMoment() + ", getStatus()=" + getStatus()
+				+ ", getClass()=" + getClass() + ", hashCode()=" + hashCode() + ", toString()=" + super.toString()
+				+ "]";
+	}
+	
 	
 	
 }
