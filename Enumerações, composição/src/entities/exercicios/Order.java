@@ -1,6 +1,8 @@
 package entities.exercicios;
 
 import java.sql.Date;
+import java.util.ArrayList;
+import java.util.List;
 
 import entities.enums.OrderStatus;
 
@@ -13,15 +15,32 @@ public class Order {
 		
 	}
 	
-	
+	private Client client;
+	private List<OrderItem> items = new ArrayList<>();
 
 	public Order(Date moment, OrderStatus status) {
 		super();
 		this.moment = moment;
 		this.status = status;
 	}
+	
+	public void addItem(OrderItem item) {
+		items.add(item);
+	}
+	
+	public void removeItem(OrderItem item) {
+		items.remove(item);
+	}
+	
+	public Double total() {
+	    double soma = 0.0;
 
+	    for (OrderItem item : items) {
+	        soma += item.subTotal();
+	    }
 
+	    return soma;
+	}
 
 	public Date getMoment() {
 		return moment;
